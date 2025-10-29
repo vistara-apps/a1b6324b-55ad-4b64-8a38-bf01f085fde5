@@ -1,0 +1,14 @@
+{
+  "name": "Bot Strategy HQ",
+  "description": "Bot Strategy HQ is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://a1b6324b-55ad-4b64-8a38-bf01f085fde5.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Bot Strategy HQ",
+      "description": "Bot Strategy HQ is a Base Mini App built with Zara.",
+      "url": "https://a1b6324b-55ad-4b64-8a38-bf01f085fde5.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

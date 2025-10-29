@@ -7,11 +7,11 @@
   "frame": {
     "version": "next",
     "name": "Bot Strategy HQ",
-    "homeUrl": "https://bot-strategy-hq.xyz",
+    "homeUrl": "https://app-f085fde5-ahpm.vercel.app",
     "iconUrl": "https://bot-strategy-hq.xyz/icon-256x256.png",
     "splashImageUrl": "https://bot-strategy-hq.xyz/splash-200x200.png",
     "splashBackgroundColor": "#0a1929",
-    "webhookUrl": "https://bot-strategy-hq.xyz/api/farcaster/webhook",
+    "webhookUrl": "https://app-f085fde5-ahpm.vercel.app/api/webhook",
     "subtitle": "Onchain Investment Strategies",
     "description": "Share, invest, and co-create investment bot strategies onchain with gasless transactions and real-time social engagement.",
     "screenshotUrls": [
@@ -20,7 +20,13 @@
       "https://bot-strategy-hq.xyz/screenshot-3.png"
     ],
     "primaryCategory": "finance",
-    "tags": ["defi", "investing", "strategies", "base", "onchain"],
+    "tags": [
+      "defi",
+      "investing",
+      "strategies",
+      "base",
+      "onchain"
+    ],
     "heroImageUrl": "https://bot-strategy-hq.xyz/og-image.png",
     "tagline": "Co-create winning investment strategies",
     "ogTitle": "Bot Strategy HQ - Onchain Investment Strategies",
